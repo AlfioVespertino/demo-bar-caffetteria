@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bar Caffetteria Centrale - Caffè, Tavola Calda & Aperitivi</title>
+    <style>
+        /* Stile generale e colori caldi da caffetteria */
+        :root {
+            --colore-primario: #3e2723; /* Marrone caffè scuro */
+            --colore-secondario: #d87a16; /* Arancio ambrato/cornetto */
+            --colore-sfondo: #faf8f5;
+            --colore-testo: #2c2c2c;
+            --verde-whatsapp: #25D366;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--colore-sfondo);
+            color: var(--colore-testo);
+            line-height: 1.6;
+        }
+
+        /* Intestazione (Hero) */
+        header {
+            background: linear-gradient(rgba(30, 18, 15, 0.75), rgba(30, 18, 15, 0.75)), 
+                        url('https://unsplash.com') center/cover;
+            color: white;
+            text-align: center;
+            padding: 70px 20px;
+        }
+
+        header h1 {
+            font-size: 2.2rem;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            margin-bottom: 25px;
+            opacity: 0.9;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 24px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+            margin: 5px;
+            transition: transform 0.2s;
+        }
+
+        .btn:active {
+            transform: scale(0.96);
+        }
+
+        .btn-menu {
+            background-color: var(--colore-secondario);
+            color: white;
+        }
+
+        .btn-whatsapp {
+            background-color: var(--verde-whatsapp);
+            color: white;
+        }
+
+        /* Contenitore principale */
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 30px 20px;
+        }
+
+        h2 {
+            text-align: center;
+            color: var(--colore-primario);
+            margin-bottom: 20px;
+            font-size: 1.8rem;
+            border-bottom: 2px solid var(--colore-secondario);
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+
+        .section-title {
+            text-align: center;
+        }
+
+        /* Sezione Menu */
+        .menu-category {
+            background: white;
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+        }
+
+        .menu-category h3 {
+            color: var(--colore-secondario);
+            margin-bottom: 15px;
+            font-size: 1.3rem;
+        }
+
+        .menu-item {
+            display: flex;
+            justify-content: space-between;
+            border-bottom: 1px dashed #e0e0e0;
+            padding: 8px 0;
+        }
+
+        .menu-item:last-child {
+            border-bottom: none;
+        }
+
+        .item-desc {
+            font-size: 0.85rem;
+            color: #666;
+        }
+
+        .price {
+            font-weight: bold;
+            color: var(--colore-primario);
+            white-space: nowrap;
+            margin-left: 15px;
+        }
+
+        /* Info e Orari */
+        .info-box {
+            background: white;
+            border-radius: 12px;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+            margin-bottom: 20px;
+        }
+
+        .info-box p {
+            margin: 8px 0;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--colore-primario);
+            color: white;
+            text-align: center;
+            padding: 20px;
+            font-size: 0.9rem;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Intestazione -->
+    <header>
+        <h1>Bar Caffetteria Centrale</h1>
+        <p>Colazioni artigianali, tavola calda siciliana e aperitivi ogni giorno</p>
+        <a href="#menu" class="btn btn-menu">Guarda il Menu</a>
+        <a href="https://wa.me" class="btn btn-whatsapp">Ordina su WhatsApp</a>
+    </header>
+
+    <div class="container">
+        <!-- Sezione Menu Digitale -->
+        <div class="section-title" id="menu">
+            <h2>Il Nostro Menu</h2>
+        </div>
+
+        <div class="menu-category">
+            <h3>☕ Caffetteria & Colazione</h3>
+            <div class="menu-item">
+                <div>
+                    <strong>Caffè Espresso</strong>
+                    <div class="item-desc">Miscela artigianale tostata</div>
+                </div>
+                <span class="price">1,10 €</span>
+            </div>
+            <div class="menu-item">
+                <div>
+                    <strong>Cappuccino</strong>
+                    <div class="item-desc">Con latte fresco alta qualità</div>
+                </div>
+                <span class="price">1,50 €</span>
+            </div>
+            <div class="menu-item">
+                <div>
+                    <strong>Cornetto Artigianale</strong>
+                    <div class="item-desc">Crema, pistacchio, cioccolato, marmellata</div>
+                </div>
+                <span class="price">1,40 €</span>
+            </div>
+            <div class="menu-item">
+                <div>
+                    <strong>Granita con Brioche</strong>
+                    <div class="item-desc">Mandorla, limone, caffè, pistacchio (con panna)</div>
+                </div>
+                <span class="price">3,50 €</span>
+            </div>
+        </div>
+
+        <div class="menu-category">
+            <h3>🥐 Tavola Calda & Rustici</h3>
+            <div class="menu-item">
+                <div>
+                    <strong>Arancino al Ragù / Burro</strong>
+                    <div class="item-desc">Preparato fresco ogni mattina</div>
+                </div>
+                <span class="price">2,20 €</span>
+            </div>
+            <div class="menu-item">
+                <div>
+                    <strong>Cartocciata / Pizzetta</strong>
+                    <div class="item-desc">Prosciutto e mozzarella, melanzane, wurstel</div>
+                </div>
+                <span class="price">2,20 €</span>
+            </div>
+            <div class="menu-item">
+                <div>
+                    <strong>Bomba Fritta o al Forno</strong>
+                    <div class="item-desc">Prosciutto e formaggio</div>
+                </div>
+                <span class="price">2,30 €</span>
+            </div>
+        </div>
+
+        <div class="menu-category">
+            <h3>🍹 Aperitivi</h3>
+            <div class="menu-item">
+                <div>
+                    <strong>Aperitivo Rinforzato</strong>
+                    <div class="item-desc">Spritz o cocktail a scelta + tagliere rustico</div>
+                </div>
+                <span class="price">7,00 €</span>
+            </div>
+            <div class="menu-item">
+                <div>
+                    <strong>Analcolico della Casa</strong>
+                    <div class="item-desc">Frutta fresca e stuzzichini salati</div>
+                </div>
+                <span class="price">5,00 €</span>
+            </div>
+        </div>
+
+        <!-- Sezione Orari e Contatti -->
+        <div class="section-title">
+            <h2>Dove Siamo & Orari</h2>
+        </div>
+
+        <div class="info-box">
+            <p><strong>📍 Indirizzo:</strong> Piazza Principale 12, Ramacca (CT)</p>
+            <p><strong>🕒 Orari:</strong> Tutti i giorni dalle 06:00 alle 21:00 (Chiuso il Martedì pomeriggio)</p>
+            <p><strong>📞 Telefono:</strong> 095 000000</p>
+            
+            <iframe 
+               src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d237.09531824999237!2d14.694036005456786!3d37.384755533436284!2m3!1f0!2f0!3f0!3m2!1i1024!                               2i768!4f13.1!5e1!3m2!1sit!2sit!4v1796028238170!5m2!1sit!2sit" 
+               width="600" 
+               height="450" 
+               style="border:0;" 
+               allowfullscreen="" 
+               loading="lazy"
+              referrerpolicy="strict-origin-when-cross-origin">
+            </iframe>
+            <br>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 Bar Caffetteria Centrale - Sito demo realizzato da [Alfio Vespertino]</p>
+    </footer>
+
+</body>
+</html>
